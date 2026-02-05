@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import CathedralStructuredData from '@/components/CathedralStructuredData'
+import MatomoAnalytics from '@/components/MatomoAnalytics'
 
 export const metadata: Metadata = {
   title: 'Git is Power | Data Sovereignty & Complete Control',
@@ -43,7 +44,10 @@ export default function RootLayout({
         <script defer data-domain="git-ispower.com" src="https://plausible.io/js/script.js"></script>
         <CathedralStructuredData siteName="Git is Power" siteUrl="https://git-ispower.com" description="Git is Power. Distributed authority. Sovereign control. Your data, your rules, your forever." theme="power" />
       </head>
-      <body>{children}</body>
+      <body>
+        <MatomoAnalytics siteId="10" />
+        {children}
+      </body>
     </html>
   )
 }
